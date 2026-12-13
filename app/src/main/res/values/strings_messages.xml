@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sms_unknown_name">your family member</string>
+    <string name="sms_missed_checkin">Tamam alert: %1$s has not checked in today (deadline %2$s). Please call to make sure they are OK.</string>
+    <string name="sms_missed_checkin_past">Tamam alert: %1$s did not check in on %2$s (deadline %3$s). Please call to make sure they are OK.</string>
+    <string name="sms_checkin_update">Update: %1$s has now checked in.</string>
+    <string name="sms_emergency">EMERGENCY: %1$s pressed the emergency button at %2$s.\n%3$s\nPlease call now.</string>
+    <string name="sms_fall">FALL: %1$s may have fallen at %2$s.\n%3$s\nPlease call now.</string>
+    <string name="sms_location">Location: %1$s</string>
+    <string name="sms_location_unavailable">Location not available.</string>
+    <string name="sms_low_battery">Tamam: %1$s’s phone battery is at %2$d%%. Please remind them to charge it.</string>
+    <string name="sms_missed_dose">Tamam: %1$s did not confirm the medicine %2$s due at %3$s.</string>
+    <string name="sms_test">This is a test from Tamam. You will get a message like this if %1$s needs you.</string>
+    <string name="alert_fall_cancelled">Possible fall detected. %1$s confirmed they are OK.</string>
+
+    <string name="channel_checkin">Check-in reminders</string>
+    <string name="channel_medicine">Medicine reminders</string>
+    <string name="channel_alerts">Family alerts</string>
+    <string name="channel_fall_service">Fall protection status</string>
+    <string name="channel_fall_alert">Fall warnings</string>
+
+    <string name="notification_checkin_title">Time to check in</string>
+    <string name="notification_checkin_text">Tap I’m OK so your family knows you are well.</string>
+    <string name="notification_family_told_title">Your family was told</string>
+    <string name="notification_family_told_text">Your family was told you have not checked in. Tap I’m OK.</string>
+    <string name="notification_family_told_past_text">Your family was told you did not check in yesterday.</string>
+    <string name="notification_unreachable_title">Your family could not be reached</string>
+    <string name="notification_unreachable_text">The message was not sent. Please call your family.</string>
+    <string name="notification_sms_off_title">Automatic alerts are off</string>
+    <string name="notification_sms_off_text">Allow SMS in Tamam so your family can be told.</string>
+    <string name="notification_fall_sent_title">Fall alert</string>
+    <string name="notification_fall_sent_text">Your family is being alerted about a possible fall.</string>
+    <string name="notification_fall_countdown_text">Tap I’m OK, or your family will be alerted in 30 seconds.</string>
+    <string name="notification_fall_service_title">Fall protection is on</string>
+    <string name="notification_fall_service_text">Tamam is watching for a possible fall.</string>
+    <string name="notification_dose_title">Medicine: %1$s</string>
+    <string name="notification_dose_text">Due at %1$s. %2$s</string>
+    <string name="notification_dose_missed_title">Missed: %1$s</string>
+    <string name="notification_dose_missed_text">The %1$s dose was not confirmed.</string>
+</resources>

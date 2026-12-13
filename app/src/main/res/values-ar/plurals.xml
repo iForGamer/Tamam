@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="contacts_count">
+        <item quantity="zero">%1$d جهة اتصال</item>
+        <item quantity="one">%1$d جهة اتصال</item>
+        <item quantity="two">%1$d جهتا اتصال</item>
+        <item quantity="few">%1$d جهات اتصال</item>
+        <item quantity="many">%1$d جهة اتصال</item>
+        <item quantity="other">%1$d جهة اتصال</item>
+    </plurals>
+    <plurals name="medicines_count">
+        <item quantity="zero">%1$d دواء</item>
+        <item quantity="one">%1$d دواء</item>
+        <item quantity="two">%1$d دواءان</item>
+        <item quantity="few">%1$d أدوية</item>
+        <item quantity="many">%1$d دواءً</item>
+        <item quantity="other">%1$d دواء</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="two">%1$d يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يوماً</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <plurals name="late_count">
+        <item quantity="zero">%1$d متأخر</item>
+        <item quantity="one">%1$d متأخر</item>
+        <item quantity="two">%1$d متأخران</item>
+        <item quantity="few">%1$d متأخرة</item>
+        <item quantity="many">%1$d متأخراً</item>
+        <item quantity="other">%1$d متأخر</item>
+    </plurals>
+    <plurals name="alerts_count">
+        <item quantity="zero">%1$d تنبيه</item>
+        <item quantity="one">%1$d تنبيه</item>
+        <item quantity="two">%1$d تنبيهان</item>
+        <item quantity="few">%1$d تنبيهات</item>
+        <item quantity="many">%1$d تنبيهاً</item>
+        <item quantity="other">%1$d تنبيه</item>
+    </plurals>
+    <plurals name="doses_count">
+        <item quantity="zero">%1$d جرعة</item>
+        <item quantity="one">%1$d جرعة</item>
+        <item quantity="two">%1$d جرعتان</item>
+        <item quantity="few">%1$d جرعات</item>
+        <item quantity="many">%1$d جرعة</item>
+        <item quantity="other">%1$d جرعة</item>
+    </plurals>
+    <plurals name="emergency_counting">
+        <item quantity="zero">سيتم الاتصال بـ %1$s خلال %2$d ثانية</item>
+        <item quantity="one">سيتم الاتصال بـ %1$s خلال %2$d ثانية</item>
+        <item quantity="two">سيتم الاتصال بـ %1$s خلال %2$d ثانيتين</item>
+        <item quantity="few">سيتم الاتصال بـ %1$s خلال %2$d ثوان</item>
+        <item quantity="many">سيتم الاتصال بـ %1$s خلال %2$d ثانية</item>
+        <item quantity="other">سيتم الاتصال بـ %1$s خلال %2$d ثانية</item>
+    </plurals>
+    <plurals name="pin_locked">
+        <item quantity="zero">محاولات كثيرة. انتظر %1$d ثانية.</item>
+        <item quantity="one">محاولات كثيرة. انتظر %1$d ثانية.</item>
+        <item quantity="two">محاولات كثيرة. انتظر %1$d ثانيتين.</item>
+        <item quantity="few">محاولات كثيرة. انتظر %1$d ثوان.</item>
+        <item quantity="many">محاولات كثيرة. انتظر %1$d ثانية.</item>
+        <item quantity="other">محاولات كثيرة. انتظر %1$d ثانية.</item>
+    </plurals>
+</resources>

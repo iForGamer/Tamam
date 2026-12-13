@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="text_label">16sp</dimen>
+    <dimen name="text_body">20sp</dimen>
+    <dimen name="text_heading">22sp</dimen>
+    <dimen name="text_button">24sp</dimen>
+    <dimen name="text_main_button">28sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_huge">40sp</dimen>
+    <dimen name="text_countdown">96sp</dimen>
+    <dimen name="line_huge">48sp</dimen>
+
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+
+    <dimen name="touch_target">56dp</dimen>
+    <dimen name="main_button_height">96dp</dimen>
+    <dimen name="big_button_height">128dp</dimen>
+    <dimen name="icon_small">24dp</dimen>
+    <dimen name="icon_medium">32dp</dimen>
+    <dimen name="icon_large">96dp</dimen>
+    <dimen name="corner_radius">16dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="content_max_width">600dp</dimen>
+    <dimen name="widget_min_width">180dp</dimen>
+    <dimen name="widget_min_height">110dp</dimen>
+</resources>

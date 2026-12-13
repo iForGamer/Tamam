@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="contacts_count">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d contacts</item>
+    </plurals>
+    <plurals name="medicines_count">
+        <item quantity="one">%1$d medicine</item>
+        <item quantity="other">%1$d medicines</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="late_count">
+        <item quantity="one">%1$d late</item>
+        <item quantity="other">%1$d late</item>
+    </plurals>
+    <plurals name="alerts_count">
+        <item quantity="one">%1$d alert</item>
+        <item quantity="other">%1$d alerts</item>
+    </plurals>
+    <plurals name="doses_count">
+        <item quantity="one">%1$d dose</item>
+        <item quantity="other">%1$d doses</item>
+    </plurals>
+    <plurals name="emergency_counting">
+        <item quantity="one">Calling %1$s in %2$d second</item>
+        <item quantity="other">Calling %1$s in %2$d seconds</item>
+    </plurals>
+    <plurals name="pin_locked">
+        <item quantity="one">Too many tries. Wait %1$d second.</item>
+        <item quantity="other">Too many tries. Wait %1$d seconds.</item>
+    </plurals>
+</resources>

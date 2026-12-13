@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="demo_senior_name" translatable="false">Ahmed</string>
+    <string name="demo_contact_first_name" translatable="false">Sara</string>
+    <string name="demo_contact_first_relation" translatable="false">Daughter</string>
+    <string name="demo_contact_second_name" translatable="false">Khalid</string>
+    <string name="demo_contact_second_relation" translatable="false">Son</string>
+    <string name="demo_medicine_first" translatable="false">Metformin</string>
+    <string name="demo_medicine_first_dosage" translatable="false">500 mg, one tablet</string>
+    <string name="demo_medicine_second" translatable="false">Amlodipine</string>
+    <string name="demo_medicine_second_dosage" translatable="false">5 mg, one tablet</string>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="TextAppearance.Tamam.Title" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tamam.Title.Huge">
+        <item name="android:textSize">@dimen/text_huge</item>
+        <item name="android:lineHeight" tools:targetApi="p">@dimen/line_huge</item>
+        <item name="lineHeight">@dimen/line_huge</item>
+    </style>
+
+    <style name="TextAppearance.Tamam.Heading" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_heading</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tamam.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+
+    <style name="TextAppearance.Tamam.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_button</item>
+    </style>
+
+    <style name="TextAppearance.Tamam.Navigation" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_label</item>
+    </style>
+
+    <style name="Tamam.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tamam.Button</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/corner_radius</item>
+        <item name="iconSize">@dimen/icon_small</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <style name="Tamam.Button.Primary" parent="Tamam.Button" />
+
+    <style name="Tamam.Button.Danger" parent="Tamam.Button">
+        <item name="backgroundTint">@color/danger</item>
+        <item name="android:textColor">@color/on_danger</item>
+        <item name="iconTint">@color/on_danger</item>
+    </style>
+
+    <style name="Tamam.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tamam.Button</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/corner_radius</item>
+        <item name="iconSize">@dimen/icon_small</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <style name="Tamam.Button.Main" parent="Tamam.Button">
+        <item name="android:minHeight">@dimen/main_button_height</item>
+        <item name="android:textSize">@dimen/text_main_button</item>
+        <item name="iconSize">@dimen/icon_medium</item>
+    </style>
+
+    <style name="Tamam.Button.Main.Ok" parent="Tamam.Button.Main">
+        <item name="backgroundTint">@color/success</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="iconTint">@color/on_primary</item>
+    </style>
+
+    <style name="Tamam.Button.Main.Danger" parent="Tamam.Button.Main">
+        <item name="backgroundTint">@color/danger</item>
+        <item name="android:textColor">@color/on_danger</item>
+        <item name="iconTint">@color/on_danger</item>
+    </style>
+
+    <style name="Tamam.Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/spacing_medium</item>
+    </style>
+
+    <style name="Tamam.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/spacing_medium</item>
+        <item name="cardCornerRadius">@dimen/corner_radius</item>
+        <item name="strokeWidth">@dimen/card_stroke</item>
+    </style>
+
+    <style name="Tamam.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tamam.Body</item>
+    </style>
+
+    <style name="Tamam.Screen" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">@dimen/spacing_medium</item>
+    </style>
+
+    <style name="Tamam.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/TextAppearance.Tamam.Navigation</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.Tamam.Navigation</item>
+        <item name="itemIconSize">@dimen/icon_medium</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+</resources>

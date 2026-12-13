@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sms_unknown_name">قريبك</string>
+    <string name="sms_missed_checkin">تنبيه تمام: %1$s لم يسجل اطمئنانه اليوم (المهلة %2$s). الرجاء الاتصال للتأكد من سلامته.</string>
+    <string name="sms_missed_checkin_past">تنبيه تمام: %1$s لم يسجل اطمئنانه يوم %2$s (المهلة %3$s). الرجاء الاتصال للتأكد من سلامته.</string>
+    <string name="sms_checkin_update">تحديث: %1$s سجل اطمئنانه الآن.</string>
+    <string name="sms_emergency">طوارئ: %1$s ضغط زر الطوارئ الساعة %2$s.\n%3$s\nالرجاء الاتصال الآن.</string>
+    <string name="sms_fall">سقوط: ربما سقط %1$s الساعة %2$s.\n%3$s\nالرجاء الاتصال الآن.</string>
+    <string name="sms_location">الموقع: %1$s</string>
+    <string name="sms_location_unavailable">الموقع غير متاح.</string>
+    <string name="sms_low_battery">تمام: بطارية هاتف %1$s عند %2$d%%. ذكّره بشحنه.</string>
+    <string name="sms_missed_dose">تمام: %1$s لم يؤكد أخذ دواء %2$s المقرر الساعة %3$s.</string>
+    <string name="sms_test">رسالة تجريبية من تمام. ستصلك رسالة مثلها إذا احتاجك %1$s.</string>
+    <string name="alert_fall_cancelled">رصد سقوط محتمل، وأكد %1$s أنه بخير.</string>
+
+    <string name="channel_checkin">تذكير الاطمئنان</string>
+    <string name="channel_medicine">تذكير الأدوية</string>
+    <string name="channel_alerts">تنبيهات العائلة</string>
+    <string name="channel_fall_service">حالة الحماية من السقوط</string>
+    <string name="channel_fall_alert">تحذيرات السقوط</string>
+
+    <string name="notification_checkin_title">حان وقت الاطمئنان</string>
+    <string name="notification_checkin_text">اضغط أنا بخير لتطمئن عائلتك.</string>
+    <string name="notification_family_told_title">تم إبلاغ عائلتك</string>
+    <string name="notification_family_told_text">تم إبلاغ عائلتك بأنك لم تسجل. اضغط أنا بخير.</string>
+    <string name="notification_family_told_past_text">تم إبلاغ عائلتك بأنك لم تسجل أمس.</string>
+    <string name="notification_unreachable_title">تعذر الوصول إلى عائلتك</string>
+    <string name="notification_unreachable_text">لم ترسل الرسالة. الرجاء الاتصال بعائلتك.</string>
+    <string name="notification_sms_off_title">التنبيهات التلقائية متوقفة</string>
+    <string name="notification_sms_off_text">اسمح لتمام بإرسال الرسائل ليتم إبلاغ عائلتك.</string>
+    <string name="notification_fall_sent_title">تنبيه سقوط</string>
+    <string name="notification_fall_sent_text">يتم تنبيه عائلتك بسقوط محتمل.</string>
+    <string name="notification_fall_countdown_text">اضغط أنا بخير، وإلا سيتم تنبيه عائلتك خلال 30 ثانية.</string>
+    <string name="notification_fall_service_title">الحماية من السقوط تعمل</string>
+    <string name="notification_fall_service_text">تمام يراقب أي سقوط محتمل.</string>
+    <string name="notification_dose_title">دواء: %1$s</string>
+    <string name="notification_dose_text">موعده %1$s. %2$s</string>
+    <string name="notification_dose_missed_title">فات: %1$s</string>
+    <string name="notification_dose_missed_text">لم يتم تأكيد جرعة الساعة %1$s.</string>
+</resources>

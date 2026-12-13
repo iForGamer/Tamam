@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                style="@style/Tamam.Screen"
+                android:layout_width="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/content_max_width">
+
+            <TextView
+                android:id="@+id/title_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_settings"
+                android:textAppearance="@style/TextAppearance.Tamam.Title" />
+
+            <include
+                android:id="@+id/row_checkin"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_contacts"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_medicines"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/fall_switch"
+                style="@style/Tamam.Switch"
+                android:text="@string/settings_fall" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_fall_hint"
+                android:textAppearance="@style/TextAppearance.Tamam.Body"
+                android:textColor="@color/text_secondary" />
+
+            <LinearLayout
+                android:id="@+id/sensitivity_block"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_sensitivity"
+                layout="@layout/view_setting_row" />
+
+            </LinearLayout>
+
+            <include layout="@layout/view_divider" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/battery_switch"
+                style="@style/Tamam.Switch"
+                android:text="@string/settings_battery" />
+
+            <LinearLayout
+                android:id="@+id/threshold_block"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_threshold"
+                layout="@layout/view_setting_row" />
+
+            </LinearLayout>
+
+            <include layout="@layout/view_divider" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/missed_notice_switch"
+                style="@style/Tamam.Switch"
+                android:text="@string/settings_missed_notice" />
+
+            <include layout="@layout/view_divider" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/read_aloud_switch"
+                style="@style/Tamam.Switch"
+                android:text="@string/settings_read_aloud" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_text_size"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_language"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_permissions"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_pin"
+                layout="@layout/view_setting_row" />
+
+            <include layout="@layout/view_divider" />
+
+            <include
+                android:id="@+id/row_backup"
+                layout="@layout/view_setting_row" />
+
+            <LinearLayout
+                android:id="@+id/demo_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <include layout="@layout/view_divider" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/demo_tools_title"
+                    android:textAppearance="@style/TextAppearance.Tamam.Heading" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/demo_tools_hint"
+                    android:textAppearance="@style/TextAppearance.Tamam.Body"
+                    android:textColor="@color/text_secondary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_fall_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/settings_simulate_fall" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_missed_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/demo_sim_missed_checkin" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_reminder_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/demo_sim_checkin_reminder" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_dose_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/demo_sim_dose" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_missed_dose_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/demo_sim_missed_dose" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/simulate_battery_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/demo_sim_low_battery" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/load_demo_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/settings_load_demo" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/demo_reset_button"
+                    style="@style/Tamam.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/settings_demo_reset" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/version_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_large"
+                android:gravity="center"
+                android:minHeight="@dimen/touch_target"
+                android:textAppearance="@style/TextAppearance.Tamam.Body"
+                android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
